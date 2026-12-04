@@ -23,19 +23,19 @@ I am an Early-Stage Researcher working at the interface of **structural bioinfor
 
 ---
 
-### 💻 Technical Stack & Computing Infrastructure
+### 💻 Technical Stack and Computing Infrastructure
 
 | Domain | Tools and Frameworks |
 | :--- | :--- |
 | **Scientific Programming and Pipelines** | Python (RDKit, NumPy, Pandas, Scipy, Scikit-learn), Bash, Conda, Git |
-| **Cheminformatics & Screening** | RDKit, Open Babel, AutoDock Vina, GNINA (CNN scoring), Lipinski/Veber ADMET |
-| **Structural Dynamics & Energetics** | GROMACS, Desmond, CHARMM/AMBER force fields, MM-GBSA/PBSA (`gmx_MMPBSA`) |
-| **Structural Bioinformatics & Modeling** | AlphaFold/ColabFold modeling, PyMOL, UCSF ChimeraX, PLIP, ProLIF |
-| **Computing & Workload Management** | Linux environment, SLURM batch execution, multi-core/GPU parallelization |
+| **Cheminformatics and Screening** | RDKit, Open Babel, AutoDock Vina, GNINA (CNN scoring), Lipinski/Veber ADMET |
+| **Structural Dynamics and Energetics** | GROMACS, Desmond, CHARMM/AMBER force fields, MM-GBSA/PBSA (`gmx_MMPBSA`) |
+| **Structural Bioinformatics and Modeling** | AlphaFold/ColabFold modeling, PyMOL, UCSF ChimeraX, PLIP, ProLIF |
+| **Computing and Workload Management** | Linux environment, SLURM batch execution, multi-core/GPU parallelization |
 
 ---
 
-### 🚀 Core Repositories & Workflows
+### 🚀 Core Repositories and Workflows
 
 - **[Automated-RDKit-3D-Ligand-Engine](https://github.com/aakilkhanemon)**  
   Modular Python pipeline handling prototropic tautomers, protonation curation, stereoisomer enumeration, and parallelized 3D conformer generation for docking-ready libraries.
