@@ -42,7 +42,7 @@ I am an Early-Stage Researcher working at the interface of **structural bioinfor
 - **[Dynamic-Virtual-Screening-Consensus](https://github.com/aakilkhanemon)**  
   Automated multi-receptor ensemble screening integrating empirical scoring (Vina), deep convolutional scoring (GNINA), and per-residue interaction filtering.
 - **[MD-Trajectory-FreeEnergy-Analysis](https://github.com/aakilkhanemon)**  
-  Bash/Python automation for GROMACS production runs, RMSD/RMSF convergence monitoring, and per-residue binding free-energy decomposition via MM-GBSA.
+  Bash/Python automation for GROMACS production runs, RMSD/RMSF convergence monitoring, and per-residue binding free-energy decomposition via MM-GBSA technique.
 - **[Systems-Pharmacology-Mpox-Framework](https://github.com/aakilkhanemon)**  
   Source code, input topologies, and scoring scripts supporting the tri-modal anti-Mpox therapeutics lead discovery study.
 
