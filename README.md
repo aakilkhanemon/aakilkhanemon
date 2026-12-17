@@ -2,7 +2,7 @@
 
 # Mohammed Emon (Aakil Khan Emon)
 ### Early-Stage Researcher | AI-Guided Molecular Discovery and Biophysical Simulations
-*Joint European MSc in Marine Biotechnology (EU-CONEXUS: UCV / LRUniv / AUA) • Visiting Research at CNRS-LIENSs*
+*Joint European MSc in Marine Biotechnology (EU-CONEXUS: UCV / LRUniv / AUA) • Visiting Research at CNRS-LIENSs, LRUniv*
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--2150--967X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-2150-967X)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Mohammed__Emon-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mohammed-Emon-4)
@@ -30,7 +30,7 @@ I am an Early-Stage Researcher working at the interface of **structural bioinfor
 | **Scientific Programming and Pipelines** | Python (RDKit, NumPy, Pandas, Scipy, Scikit-learn), Bash, Conda, Git |
 | **Cheminformatics and Screening** | RDKit, Open Babel, AutoDock Vina, GNINA (CNN scoring), Lipinski/Veber ADMET |
 | **Structural Dynamics and Energetics** | GROMACS, Desmond, CHARMM/AMBER force fields, MM-GBSA/PBSA (`gmx_MMPBSA`) |
-| **Structural Bioinformatics and Modeling** | AlphaFold/ColabFold modeling, PyMOL, UCSF ChimeraX, PLIP, ProLIF |
+| **Structural Bioinformatics and Modeling** | AlphaFold/ColabFold modeling, PyMOL, ChimeraX, PLIP, ProLIF |
 | **Computing and Workload Management** | Linux environment, SLURM batch execution, multi-core/GPU parallelization |
 
 ---
